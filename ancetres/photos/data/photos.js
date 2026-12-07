@@ -28,14 +28,15 @@ const photos = [
     "file": "1891-04-04_Acte_de_naissance_de_Jean-Antoine_Féréol.p3.jpg",
     "titre": "Acte de naissance de Jean-Antoine Féréol.p3",
     "date": "1891-04-04",
-    "personnes": []
+    "personnes": [3]
   },
   {
     "file": "1899-05-15_Acte_de_naissance_de Louise,_Emma_Coste_p4.jpg",
     "titre": "Acte de naissance de Louise, Emma Coste",
     "date": "1899-05-15",
     "personnes": [
-      4
+      4,
+      3
     ]
   },
   {
