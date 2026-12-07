@@ -7,7 +7,7 @@ import re
 # CHEMINS (conservés depuis le script original)
 # --------------------------------------------------
 
-PHOTOS_DIR = "../ancetres/photos/mini"
+PHOTOS_DIR = "../ancetres/photos/miniatures"
 OUTPUT_FILE = "../ancetres/photos/data/photos.js"
 
 photos = []
