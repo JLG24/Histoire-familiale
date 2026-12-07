@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const figure = document.createElement("figure");
 
     const img = document.createElement("img");
-    img.src = "../../ancetres/photos/miniatures/" + photo.file;
+    img.src = "../../ancetres/photos/mini/" + photo.file;
     img.alt = photo.titre;
     img.style.cursor = "pointer";
 
