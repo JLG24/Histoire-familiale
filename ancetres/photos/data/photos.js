@@ -20,7 +20,8 @@ const photos = [
     "titre": "Acte de naissance de Laure Chillaud",
     "date": "1879",
     "personnes": [
-      15
+      15,
+      3
     ]
   },
   {
