@@ -1,48 +1,59 @@
 const photos = [
   {
-    "file": "1862_n-jean-fereo_p18.jpg",
-    "titre": "N-jean-fereo",
+    "file": "1862_Acte_de_naissance_de_Jean_Féréol_p10.jpg",
+    "titre": "Acte de naissance d Jean Féréol",
     "date": "1862",
     "personnes": [
-      18
+      10
     ]
   },
   {
-    "file": "1870-12-25_n_pierre_coste_p19.jpg",
-    "titre": "N pierre coste",
+    "file": "1870-12-25_Acte_de_naissance_de_Pierre_Coste_p12.jpg",
+    "titre": "Acte de naissance de Pierre Coste",
     "date": "1870-12-25",
     "personnes": [
-      19
+      12
     ]
   },
   {
-    "file": "1879_n_p15.jpg",
-    "titre": "N",
+    "file": "1879_Acte_de_naissance_de_Laure_Chillaud_p15.jpg",
+    "titre": "Acte de naissance de Laure Chillaud",
     "date": "1879",
     "personnes": [
       15
     ]
   },
   {
-    "file": "1891-04-04_n_jean_fereol.p3.jpg",
-    "titre": "N jean fereol.p3",
+    "file": "1891-04-04_Acte_de_naissance_de_Jean-Antoine_Féréol.p3.jpg",
+    "titre": "Acte de naissance de Jean-Antoine Féréol.p3",
     "date": "1891-04-04",
     "personnes": []
   },
   {
-    "file": "1899-05-15_n_p4.jpg",
-    "titre": "N",
+    "file": "1899-05-15_Acte_de_naissance_de Louise,_Emma_Coste_p4.jpg",
+    "titre": "Acte de naissance de Louise, Emma Coste",
     "date": "1899-05-15",
     "personnes": [
       4
     ]
   },
   {
-    "file": "1920-07-04_m_fereol_coste_p3-p4.jpg",
-    "titre": "M fereol costep4",
+    "file": "1920-07-04_Acte_de_mariage_de_Jean_FÉRÉOL_et_Emma_COSTE_p3-p4.jpg",
+    "titre": "Acte de mariage de Jean FÉRÉOL et Emma COSTE",
     "date": "1920-07-04",
     "personnes": [
-      3
+      3,
+      4
+    ]
+  },
+  {
+    "file": "1929_Devant_la_gendarmerie_de_Cadouin_Emma_Féréol_est_p2-p3-p4.jpg",
+    "titre": "Devant la gendarmerie de Cadouin Emma Féréol est",
+    "date": "1929",
+    "personnes": [
+      2,
+      3,
+      4
     ]
   },
   {
@@ -52,22 +63,8 @@ const photos = [
     "personnes": []
   },
   {
-    "file": "1929_cadouin_p2-p3-p4.jpg",
-    "titre": "Cadouinp3-p4",
-    "date": "1929",
-    "personnes": [
-      2
-    ]
-  },
-  {
-    "file": "1930PG.jpg",
-    "titre": "",
-    "date": "1930PG",
-    "personnes": []
-  },
-  {
     "file": "1930_PG_p1.jpg",
-    "titre": "Pg",
+    "titre": "PG",
     "date": "1930",
     "personnes": [
       1
@@ -82,14 +79,8 @@ const photos = [
     ]
   },
   {
-    "file": "1931PGfreresoeur.jpg",
-    "titre": "",
-    "date": "1931PGfreresoeur",
-    "personnes": []
-  },
-  {
     "file": "1931_PGfreresoeur_p1.jpg",
-    "titre": "Pgfreresoeur",
+    "titre": "PGfreresoeur",
     "date": "1931",
     "personnes": [
       1
@@ -104,26 +95,8 @@ const photos = [
     ]
   },
   {
-    "file": "1932PGavion1.jpg",
-    "titre": "",
-    "date": "1932PGavion1",
-    "personnes": []
-  },
-  {
-    "file": "1932PGavionIA.jpg",
-    "titre": "",
-    "date": "1932PGavionIA",
-    "personnes": []
-  },
-  {
-    "file": "1932PGmerFetS.jpg",
-    "titre": "",
-    "date": "1932PGmerFetS",
-    "personnes": []
-  },
-  {
     "file": "1932_PGavion1_p1.jpg",
-    "titre": "Pgavion1",
+    "titre": "PGavion1",
     "date": "1932",
     "personnes": [
       1
@@ -131,35 +104,15 @@ const photos = [
   },
   {
     "file": "1932_PGavionIA_p1.jpg",
-    "titre": "Pgavionia",
+    "titre": "PGavionIA",
     "date": "1932",
     "personnes": [
       1
     ]
-  },
-  {
-    "file": "1932_PGmerFetS._p1jpg.jpg",
-    "titre": "Pgmerfets.jpg",
-    "date": "1932",
-    "personnes": [
-      1
-    ]
-  },
-  {
-    "file": "1933 PG concours plage1.jpg",
-    "titre": "",
-    "date": "1933 PG concours plage1",
-    "personnes": []
-  },
-  {
-    "file": "1933PGconcours.plage.jpg",
-    "titre": "",
-    "date": "1933PGconcours.plage",
-    "personnes": []
   },
   {
     "file": "1933_PG concours plage1_p1.jpg",
-    "titre": "Pg concours plage1",
+    "titre": "PG concours plage1",
     "date": "1933",
     "personnes": [
       1
@@ -167,7 +120,7 @@ const photos = [
   },
   {
     "file": "1933_PGconcours.plage_p1.jpg",
-    "titre": "Pgconcours.plage",
+    "titre": "PGconcours.plage",
     "date": "1933",
     "personnes": [
       1
@@ -182,32 +135,14 @@ const photos = [
     ]
   },
   {
-    "file": "1933groupe.jpg",
-    "titre": "",
-    "date": "1933groupe",
-    "personnes": []
-  },
-  {
-    "file": "1935PGaneIA.jpg",
-    "titre": "",
-    "date": "1935PGaneIA",
-    "personnes": []
-  },
-  {
-    "file": "1935PGjardinFetS.jpg",
-    "titre": "",
-    "date": "1935PGjardinFetS",
-    "personnes": []
-  },
-  {
-    "file": "1935PGvoiture.jpg",
-    "titre": "",
-    "date": "1935PGvoiture",
+    "file": "1935-08-14_PG Petit marocain.jpg",
+    "titre": "PG Petit marocain",
+    "date": "1935-08-14",
     "personnes": []
   },
   {
     "file": "1935_PGaneIA_p1.jpg",
-    "titre": "Pganeia",
+    "titre": "PGaneIA",
     "date": "1935",
     "personnes": [
       1
@@ -215,7 +150,7 @@ const photos = [
   },
   {
     "file": "1935_PGjardinFetS_p1.jpg",
-    "titre": "Pgjardinfets",
+    "titre": "PGjardinFetS",
     "date": "1935",
     "personnes": [
       1
@@ -223,39 +158,15 @@ const photos = [
   },
   {
     "file": "1935_PGvoiture_p1.jpg",
-    "titre": "Pgvoiture",
+    "titre": "PGvoiture",
     "date": "1935",
     "personnes": [
       1
     ]
   },
   {
-    "file": "1936PGAneIA.jpg",
-    "titre": "",
-    "date": "1936PGAneIA",
-    "personnes": []
-  },
-  {
-    "file": "1936PGCroquet.jpg",
-    "titre": "",
-    "date": "1936PGCroquet",
-    "personnes": []
-  },
-  {
-    "file": "1936PGJardin.jpg",
-    "titre": "",
-    "date": "1936PGJardin",
-    "personnes": []
-  },
-  {
-    "file": "1936PGcostume.jpg",
-    "titre": "",
-    "date": "1936PGcostume",
-    "personnes": []
-  },
-  {
     "file": "1936_PGAneIA_p1.jpg",
-    "titre": "Pganeia",
+    "titre": "PGAneIA",
     "date": "1936",
     "personnes": [
       1
@@ -263,7 +174,7 @@ const photos = [
   },
   {
     "file": "1936_PGCroquet_p1.jpg",
-    "titre": "Pgcroquet",
+    "titre": "PGCroquet",
     "date": "1936",
     "personnes": [
       1
@@ -271,7 +182,7 @@ const photos = [
   },
   {
     "file": "1936_PGcostume_p1.jpg",
-    "titre": "Pgcostume",
+    "titre": "PGcostume",
     "date": "1936",
     "personnes": [
       1
@@ -302,38 +213,8 @@ const photos = [
     ]
   },
   {
-    "file": "1937 PG dindons.jpg",
-    "titre": "",
-    "date": "1937 PG dindons",
-    "personnes": []
-  },
-  {
-    "file": "1937 dindons FetS.jpg",
-    "titre": "",
-    "date": "1937 dindons FetS",
-    "personnes": []
-  },
-  {
-    "file": "1937PGMarché.jpg",
-    "titre": "",
-    "date": "1937PGMarché",
-    "personnes": []
-  },
-  {
-    "file": "1937PGcommunion.jpg",
-    "titre": "",
-    "date": "1937PGcommunion",
-    "personnes": []
-  },
-  {
-    "file": "1937PGparentsGermaine.jpg",
-    "titre": "",
-    "date": "1937PGparentsGermaine",
-    "personnes": []
-  },
-  {
     "file": "1937_EnfancePapy0015_p1.jpg",
-    "titre": "Enfancepapy0015",
+    "titre": "EnfancePapy0015",
     "date": "1937",
     "personnes": [
       1
@@ -349,7 +230,7 @@ const photos = [
   },
   {
     "file": "1937_dindons FetS_p1.jpg",
-    "titre": "Dindons fets",
+    "titre": "Dindons FetS",
     "date": "1937",
     "personnes": [
       1
@@ -384,38 +265,31 @@ const photos = [
     "personnes": []
   },
   {
-    "file": "1940_gg_p5-p6.jpg",
-    "titre": "Ggp6",
-    "date": "1940",
-    "personnes": [
-      5
-    ]
-  },
-  {
-    "file": "1941_famille_p1-p5-p6.jpg",
-    "titre": "Famillep5-p6",
-    "date": "1941",
+    "file": "1939-06-02_Pierre_reçu à l'examen_des_bourses_(Le_Petit_Marocain)_p1.jpg",
+    "titre": "Pierre reçu à l'examen des bourses (Le Petit Marocain)",
+    "date": "1939-06-02",
     "personnes": [
       1
     ]
   },
   {
-    "file": "1944PG2.jpg",
-    "titre": "",
-    "date": "1944PG2",
-    "personnes": []
+    "file": "1940_gg_p5-p6.jpg",
+    "titre": "Gg",
+    "date": "1940",
+    "personnes": [
+      5,
+      6
+    ]
   },
   {
-    "file": "1944PGbarrage.jpg",
-    "titre": "",
-    "date": "1944PGbarrage",
-    "personnes": []
-  },
-  {
-    "file": "1944PGdeguisement.jpg",
-    "titre": "",
-    "date": "1944PGdeguisement",
-    "personnes": []
+    "file": "1941_famille_p1-p5-p6.jpg",
+    "titre": "Famille",
+    "date": "1941",
+    "personnes": [
+      1,
+      5,
+      6
+    ]
   },
   {
     "file": "1944_barrage_p1.jpg",
@@ -434,12 +308,6 @@ const photos = [
     ]
   },
   {
-    "file": "1945PGchasse.jpg",
-    "titre": "",
-    "date": "1945PGchasse",
-    "personnes": []
-  },
-  {
     "file": "1945_chasse_p1.jpg",
     "titre": "Chasse",
     "date": "1945",
@@ -451,24 +319,6 @@ const photos = [
     "file": "1945_p1.jpg",
     "titre": "P1",
     "date": "1945",
-    "personnes": []
-  },
-  {
-    "file": "1946PG.jpg",
-    "titre": "",
-    "date": "1946PG",
-    "personnes": []
-  },
-  {
-    "file": "1946PGRoseaux.jpg",
-    "titre": "",
-    "date": "1946PGRoseaux",
-    "personnes": []
-  },
-  {
-    "file": "1946PGsaharienne.jpg",
-    "titre": "",
-    "date": "1946PGsaharienne",
     "personnes": []
   },
   {
@@ -494,34 +344,16 @@ const photos = [
     ]
   },
   {
-    "file": "1947PGarmee (1).jpg",
-    "titre": "",
-    "date": "1947PGarmee (1)",
-    "personnes": []
-  },
-  {
-    "file": "1947PGarmee.jpg",
-    "titre": "",
-    "date": "1947PGarmee",
-    "personnes": []
-  },
-  {
-    "file": "1947PGtrio.jpg",
-    "titre": "",
-    "date": "1947PGtrio",
-    "personnes": []
-  },
-  {
-    "file": "1947_armee1_p1.jpg",
-    "titre": "Armee1",
+    "file": "1947_Pierre_?_Lucien Gonin_p1.jpg",
+    "titre": "Pierre ? Lucien Gonin",
     "date": "1947",
     "personnes": [
       1
     ]
   },
   {
-    "file": "1947_armee_p1.jpg",
-    "titre": "Armee",
+    "file": "1947_Service_militaire_p1.jpg",
+    "titre": "Service militaire",
     "date": "1947",
     "personnes": [
       1
@@ -534,32 +366,13 @@ const photos = [
     "personnes": []
   },
   {
-    "file": "1947_trio_p1.jpg",
-    "titre": "Trio",
-    "date": "1947",
-    "personnes": [
-      1
-    ]
-  },
-  {
-    "file": "1948PGMadrid.jpg",
-    "titre": "",
-    "date": "1948PGMadrid",
-    "personnes": []
-  },
-  {
-    "file": "1948_madrid_p1-p6.jpg",
-    "titre": "Madridp6",
+    "file": "1948_Halte à Madrid_Lucien_Gonin,_Pierrot,_Geneviève_Giraudel,_Arlette_p1-p6.jpg",
+    "titre": "Halte à Madrid Lucien Gonin, Pierrot, Geneviève Giraudel, Arlette",
     "date": "1948",
     "personnes": [
-      1
+      1,
+      6
     ]
-  },
-  {
-    "file": "1949PG3.jpg",
-    "titre": "",
-    "date": "1949PG3",
-    "personnes": []
   },
   {
     "file": "1949_a_p1.jpg",
@@ -576,22 +389,16 @@ const photos = [
     "personnes": []
   },
   {
-    "file": "1950PGcasablanca.jpg",
-    "titre": "",
-    "date": "1950PGcasablanca",
-    "personnes": []
-  },
-  {
-    "file": "1950_casablanca_p2.jpg",
-    "titre": "Casablanca",
+    "file": "1950_Premièe_ecole_mazagan_p2.jpg",
+    "titre": "Premièe ecole mazagan",
     "date": "1950",
     "personnes": [
       2
     ]
   },
   {
-    "file": "1950_ecole_mazagan_p2.jpg",
-    "titre": "Ecole mazagan",
+    "file": "1950_casablanca_p2.jpg",
+    "titre": "Casablanca",
     "date": "1950",
     "personnes": [
       2
@@ -606,12 +413,6 @@ const photos = [
     ]
   },
   {
-    "file": "1956_PG maitre d'école.jpg",
-    "titre": "Pg maitre d'école",
-    "date": "1956",
-    "personnes": []
-  },
-  {
     "file": "1956_maitre_p1.jpg",
     "titre": "Maitre",
     "date": "1956",
@@ -621,18 +422,19 @@ const photos = [
   },
   {
     "file": "1958-10_mussidan_p1-p7.jpg",
-    "titre": "Mussidanp7",
+    "titre": "Mussidan",
     "date": "1958-10",
     "personnes": [
-      1
+      1,
+      7
     ]
   },
   {
     "file": "1960-04_ecole_p1_p8.jpg",
-    "titre": "Ecole",
+    "titre": "Ecole p1",
     "date": "1960-04",
     "personnes": [
-      1
+      8
     ]
   },
   {
@@ -642,11 +444,29 @@ const photos = [
     "personnes": []
   },
   {
-    "file": "1962_balade_p3-p7-p8.jpg",
-    "titre": "Baladep7-p8",
+    "file": "1962-06_fete_ecole_p7.jpg",
+    "titre": "Fete ecole",
+    "date": "1962-06",
+    "personnes": [
+      7
+    ]
+  },
+  {
+    "file": "1962_04_jardin_stlaurent_p2.jpg",
+    "titre": "04 jardin stlaurent",
     "date": "1962",
     "personnes": [
-      3
+      2
+    ]
+  },
+  {
+    "file": "1962_balade_p3-p7-p8.jpg",
+    "titre": "Balade",
+    "date": "1962",
+    "personnes": [
+      3,
+      7,
+      8
     ]
   },
   {
@@ -669,50 +489,69 @@ const photos = [
   },
   {
     "file": "1963-08_jardin_mussidan_p2-p4-p7-p8.jpg",
-    "titre": "Jardin mussidanp4-p7-p8",
+    "titre": "Jardin mussidan",
     "date": "1963-08",
     "personnes": [
-      2
+      2,
+      4,
+      7,
+      8
     ]
   },
   {
     "file": "1963_arzens_p1-p2-p3.jpg",
-    "titre": "Arzensp2-p3",
+    "titre": "Arzens",
     "date": "1963",
     "personnes": [
-      1
+      1,
+      2,
+      3
     ]
   },
   {
     "file": "1964-09_champignons_p1-p7-p8.jpg",
-    "titre": "Champignonsp7-p8",
+    "titre": "Champignons",
     "date": "1964-09",
     "personnes": [
-      1
+      1,
+      7,
+      8
     ]
   },
   {
     "file": "1964-09_champignons_p1-p7.jpg",
-    "titre": "Champignonsp7",
+    "titre": "Champignons",
     "date": "1964-09",
     "personnes": [
-      1
+      1,
+      7
     ]
   },
   {
     "file": "1964_cusine_mussidan_p2-p3.jpg",
-    "titre": "Cusine mussidanp3",
+    "titre": "Cusine mussidan",
     "date": "1964",
     "personnes": [
-      2
+      2,
+      3
     ]
   },
   {
     "file": "1965_mussidan_p1-p2-p7.jpg",
-    "titre": "Mussidanp2-p7",
+    "titre": "Mussidan",
     "date": "1965",
     "personnes": [
-      1
+      1,
+      2,
+      7
+    ]
+  },
+  {
+    "file": "1966_vichy_p2.jpg",
+    "titre": "Vichy",
+    "date": "1966",
+    "personnes": [
+      2
     ]
   },
   {
@@ -725,10 +564,11 @@ const photos = [
   },
   {
     "file": "1974_chevreau_p1-p7.jpg",
-    "titre": "Chevreaup7",
+    "titre": "Chevreau",
     "date": "1974",
     "personnes": [
-      1
+      1,
+      7
     ]
   },
   {
@@ -746,6 +586,15 @@ const photos = [
     ]
   },
   {
+    "file": "1978_ruche_p1-p7.jpg",
+    "titre": "Ruche",
+    "date": "1978",
+    "personnes": [
+      1,
+      7
+    ]
+  },
+  {
     "file": "1980_Ecolea_p1.jpg",
     "titre": "Ecolea",
     "date": "1980",
@@ -757,42 +606,6 @@ const photos = [
     "file": "1982_p7-p9.jpg",
     "titre": "P7-p9",
     "date": "1982",
-    "personnes": []
-  },
-  {
-    "file": "Ecolea.jpg",
-    "titre": "",
-    "date": "Ecolea",
-    "personnes": []
-  },
-  {
-    "file": "EnfancePapy0015.jpg",
-    "titre": "",
-    "date": "EnfancePapy0015",
-    "personnes": []
-  },
-  {
-    "file": "EnfancePapy0019.jpg",
-    "titre": "",
-    "date": "EnfancePapy0019",
-    "personnes": []
-  },
-  {
-    "file": "EnfancePapy0020.jpg",
-    "titre": "",
-    "date": "EnfancePapy0020",
-    "personnes": []
-  },
-  {
-    "file": "EnfancePapy0021.jpg",
-    "titre": "",
-    "date": "EnfancePapy0021",
-    "personnes": []
-  },
-  {
-    "file": "EnfancePapy0030.jpg",
-    "titre": "",
-    "date": "EnfancePapy0030",
     "personnes": []
   }
 ];

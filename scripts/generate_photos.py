@@ -7,7 +7,7 @@ import re
 # CHEMINS (conservés depuis le script original)
 # --------------------------------------------------
 
-PHOTOS_DIR = "../ancetres/photos/miniatures"
+PHOTOS_DIR = "../ancetres/photos/mini"
 OUTPUT_FILE = "../ancetres/photos/data/photos.js"
 
 photos = []
@@ -71,7 +71,8 @@ for filename in fichiers:
             continue
 
     # Nettoyage du titre
-    titre = reste.replace("_", " ").strip().capitalize()
+    titre = reste.replace("_", " ").strip()
+    titre = titre[0].upper() + titre[1:] if titre else ""
 
     if not titre:
         print(f"ATTENTION : titre manquant : {filename}")
