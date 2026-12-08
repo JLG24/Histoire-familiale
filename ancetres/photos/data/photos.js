@@ -77,8 +77,8 @@ const photos = [
     ]
   },
   {
-    "file": "1930_Mazagan=Mon_père_3_ans_p1.jpg",
-    "titre": "Mazagan:Mon père 3 ans",
+    "file": "1930_Mazagan=Mon_pere_3_ans_p1.jpg",
+    "titre": "Mazagan:Mon pere 3 ans",
     "date": "1930",
     "personnes": [
       1
