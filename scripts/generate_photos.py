@@ -72,6 +72,7 @@ for filename in fichiers:
 
     # Nettoyage du titre
     titre = reste.replace("_", " ").strip()
+    titre = titre.replace("=", ":")
     titre = titre[0].upper() + titre[1:] if titre else ""
 
     if not titre:
