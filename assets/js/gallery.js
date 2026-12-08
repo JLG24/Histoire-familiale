@@ -30,7 +30,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const figure = document.createElement("figure");
 
     const img = document.createElement("img");
-    img.src = "../../ancetres/photos/mini/" + encodeURIComponent(photo.file);
+  
+    const fichier = encodeURI(photo.file)
+      .replace(/#/g, "%23")
+      .replace(/\?/g, "%3F");
+
+    img.src = "../../ancetres/photos/mini/" + fichier;
+
     img.alt = photo.titre;
     img.style.cursor = "pointer";
 
