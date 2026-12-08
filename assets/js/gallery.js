@@ -31,11 +31,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const img = document.createElement("img");
   
-    const fichier = encodeURI(photo.file)
-      .replace(/#/g, "%23")
-      .replace(/\?/g, "%3F");
+    const fichier = encodeURI(photo.file.normalize("NFC"))
+  .replace(/#/g, "%23")
+  .replace(/\?/g, "%3F");
 
-    img.src = "../../ancetres/photos/mini/" + fichier;
+img.src = "../../ancetres/photos/mini/" + fichier;
 
     img.alt = photo.titre;
     img.style.cursor = "pointer";
