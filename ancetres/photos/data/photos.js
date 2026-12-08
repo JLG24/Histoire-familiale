@@ -1,7 +1,7 @@
 const photos = [
   {
     "file": "1862_Acte_de_naissance_de_Jean_Féréol_p10.jpg",
-    "titre": "Acte de naissance d Jean Féréol",
+    "titre": "Acte de naissance de Jean Féréol",
     "date": "1862",
     "personnes": [
       10
@@ -20,23 +20,23 @@ const photos = [
     "titre": "Acte de naissance de Laure Chillaud",
     "date": "1879",
     "personnes": [
-      15,
-      3
+      15
     ]
   },
   {
-    "file": "1891-04-04_Acte_de_naissance_de_Jean-Antoine_Féréol.p3.jpg",
-    "titre": "Acte de naissance de Jean-Antoine Féréol.p3",
+    "file": "1891-04-04_Acte_de_naissance_de_Jean-Antoine_Féréol_p3.jpg",
+    "titre": "Acte de naissance de Jean-Antoine Féréol",
     "date": "1891-04-04",
-    "personnes": [3]
+    "personnes": [
+      3
+    ]
   },
   {
     "file": "1899-05-15_Acte_de_naissance_de Louise,_Emma_Coste_p4.jpg",
     "titre": "Acte de naissance de Louise, Emma Coste",
     "date": "1899-05-15",
     "personnes": [
-      4,
-      3
+      4
     ]
   },
   {
@@ -49,40 +49,44 @@ const photos = [
     ]
   },
   {
-    "file": "1929_Devant_la_gendarmerie_de_Cadouin_Emma_Féréol_est_p2-p3-p4.jpg",
-    "titre": "Devant la gendarmerie de Cadouin Emma Féréol est",
+    "file": "1929_2ans_p2.jpg",
+    "titre": "2ans",
+    "date": "1929",
+    "personnes": [
+      2
+    ]
+  },
+  {
+    "file": "1929_Devant_la_gendarmerie_de_Cadouin=Emma_Féréol_en_robe_noire, Jean_Féréol_est_le deuxième_gendarme _à_droite_devant_lui-sans_doute_leur_fils_Guy_et_peut_être_Janine_p2-p3-p4-p18.jpg",
+    "titre": "Devant la gendarmerie de Cadouin:Emma Féréol en robe noire, Jean Féréol est le deuxième gendarme  à droite devant lui-sans doute leur fils Guy et peut être Janine",
     "date": "1929",
     "personnes": [
       2,
       3,
-      4
+      4,
+      18
     ]
   },
   {
-    "file": "1929_P1.jpg",
-    "titre": "P1",
-    "date": "1929",
-    "personnes": []
+    "file": "1930_Mazagan=Ma_grand-mère_et_mon_père_devant_la_maison_de_mes_grands-parents_en_construction_p1-p6.jpg",
+    "titre": "Mazagan:Ma grand-mère et mon père devant la maison de mes grands-parents en construction",
+    "date": "1930",
+    "personnes": [
+      1,
+      6
+    ]
   },
   {
-    "file": "1930_PG_p1.jpg",
-    "titre": "PG",
+    "file": "1930_Mazagan=Mon_père_3_ans_p1.jpg",
+    "titre": "Mazagan:Mon père 3 ans",
     "date": "1930",
     "personnes": [
       1
     ]
   },
   {
-    "file": "1930_construction_p1.jpg",
-    "titre": "Construction",
-    "date": "1930",
-    "personnes": [
-      1
-    ]
-  },
-  {
-    "file": "1931_PGfreresoeur_p1.jpg",
-    "titre": "PGfreresoeur",
+    "file": "1931_Mazagan=Mon_père_avec_son_frère_et_sa_soeur_p1.jpg",
+    "titre": "Mazagan:Mon père avec son frère et sa soeur",
     "date": "1931",
     "personnes": [
       1
@@ -97,17 +101,34 @@ const photos = [
     ]
   },
   {
-    "file": "1932_PGavion1_p1.jpg",
-    "titre": "PGavion1",
+    "file": "1932_Mazagan=Mon_père_avec_son_frère_et_sa_soeur_p1-p6.jpg",
+    "titre": "Mazagan:Mon père avec son frère et sa soeur",
+    "date": "1932",
+    "personnes": [
+      1,
+      6
+    ]
+  },
+  {
+    "file": "1932_Mazagan=Mon_père_avec_son_frère_et_sa_soeur_p1.jpg",
+    "titre": "Mazagan:Mon père avec son frère et sa soeur",
     "date": "1932",
     "personnes": [
       1
     ]
   },
   {
-    "file": "1932_PGavionIA_p1.jpg",
-    "titre": "PGavionIA",
+    "file": "1932_Mazagan=Mon_père_avec_son_frère_et_sa_soeur_p1_p24.jpg",
+    "titre": "Mazagan:Mon père avec son frère et sa soeur p1",
     "date": "1932",
+    "personnes": [
+      24
+    ]
+  },
+  {
+    "file": "1933_Maroc_?_=_1_=_Pierre,_2_=_son_père,_3_=_sa_mère_?_,4_=_son_frère,_5_=_sa_soeur_p1.jpg",
+    "titre": "Maroc ? : 1 : Pierre, 2 : son père, 3 : sa mère ? ,4 : son frère, 5 : sa soeur",
+    "date": "1933",
     "personnes": [
       1
     ]
@@ -123,14 +144,6 @@ const photos = [
   {
     "file": "1933_PGconcours.plage_p1.jpg",
     "titre": "PGconcours.plage",
-    "date": "1933",
-    "personnes": [
-      1
-    ]
-  },
-  {
-    "file": "1933_groupe_p1.jpg",
-    "titre": "Groupe",
     "date": "1933",
     "personnes": [
       1
