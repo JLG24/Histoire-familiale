@@ -64,9 +64,15 @@ img.src = "../../ancetres/photos/mini/" + fichier;
 
   lightbox.classList.add("active");   // ← changement ici
 
-  lightboxImg.src = "../../ancetres/photos/originaux/" + photo.file;
+ const fichier = encodeURI(photo.file.normalize("NFC"))
+    .replace(/#/g, "%23")
+    .replace(/\?/g, "%3F");
+
+  lightboxImg.src = "../../ancetres/photos/originaux/" + fichier;
+
   caption.textContent = photo.date + " — " + photo.titre;
 }
+
 
 function closeLightbox() {
   lightbox.classList.remove("active");  // ← changement ici
