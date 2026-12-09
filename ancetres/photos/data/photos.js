@@ -68,6 +68,17 @@ const photos = [
     ]
   },
   {
+    "file": "1929_Devant_la_gendarmerie_de_Cadouin_=_Emma_Féréol_(1)__Jean_Féréol_(2)_Guy_(3)et_Janine_?_(4)_p2-p3-p4-p18.jpg",
+    "titre": "Devant la gendarmerie de Cadouin : Emma Féréol (1)  Jean Féréol (2) Guy (3)et Janine ? (4)",
+    "date": "1929",
+    "personnes": [
+      2,
+      3,
+      4,
+      18
+    ]
+  },
+  {
     "file": "1930_Mazagan=Ma_grand-mère_et_mon_père_devant_la_maison_de_mes_grands-parents_en_construction_p1-p6.jpg",
     "titre": "Mazagan:Ma grand-mère et mon père devant la maison de mes grands-parents en construction",
     "date": "1930",
@@ -126,8 +137,32 @@ const photos = [
     ]
   },
   {
+    "file": "1933_=_Mon_père_avec_son_frère_et_sa_soeur_p1.jpg",
+    "titre": ": Mon père avec son frère et sa soeur",
+    "date": "1933",
+    "personnes": [
+      1
+    ]
+  },
+  {
+    "file": "1933_Concours_chateau_de_sable_=_Mon_père_et_sa_soeur_p1.jpg",
+    "titre": "Concours chateau de sable : Mon père et sa soeur",
+    "date": "1933",
+    "personnes": [
+      1
+    ]
+  },
+  {
     "file": "1933_Maroc_?_=_1_=_Pierre,_2_=_son_père,_3_=_sa_mère_?_,4_=_son_frère,_5_=_sa_soeur_p1.jpg",
     "titre": "Maroc ? : 1 : Pierre, 2 : son père, 3 : sa mère ? ,4 : son frère, 5 : sa soeur",
+    "date": "1933",
+    "personnes": [
+      1
+    ]
+  },
+  {
+    "file": "1933_Maroc_?_=_Pierre_(1),_son_père,_(2),_sa_mère_?_,(3),_son_frère,_(4),_sa_soeur_(5)_p1.jpg",
+    "titre": "Maroc ? : Pierre (1), son père, (2), sa mère ? ,(3), son frère, (4), sa soeur (5)",
     "date": "1933",
     "personnes": [
       1
