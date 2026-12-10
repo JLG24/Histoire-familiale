@@ -85,6 +85,14 @@ const photos = [
     ]
   },
   {
+    "file": "1931_=_Portrait_p3.jpg",
+    "titre": ": Portrait",
+    "date": "1931",
+    "personnes": [
+      3
+    ]
+  },
+  {
     "file": "1931_Mazagan=Mon_père_avec_son_frère_et_sa_soeur_p1.jpg",
     "titre": "Mazagan:Mon père avec son frère et sa soeur",
     "date": "1931",
